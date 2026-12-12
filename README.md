@@ -1,49 +1,20 @@
-<div align="center">
+# Hi, I'm Marin
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=500&color=F2F2F2&center=true&width=435&lines=Hi+there!+I'm+Marin.;Full-Stack+Web+Developer;Always+learning)](https://git.io/typing-svg)
+I'm a full-stack developer from Split, Croatia, working mainly with React, Next.js, TypeScript and Laravel.
 
-## 👋 Hey, I'm Marin!
+At work I build features from database design to the interface: access control, data exports, real-time updates and reporting. That code is private, so what you see here is mostly from my studies.
 
-I'm a full-stack developer who loves building modern, performant web apps. Passionate about clean code, UI/UX and always learning something new.
+I'm also completing a graduate degree in Data Science and Engineering at the University of Split, where I'm most interested in machine learning on text and speech.
 
-## 💻 My Tech Stack
+## Selected project
 
-### Languages
-![JavaScript](https://skillicons.dev/icons?i=js)
-![TypeScript](https://skillicons.dev/icons?i=ts)
-![PHP](https://skillicons.dev/icons?i=php)
+**[Restaurant ordering application](https://github.com/mcovic/UPI_restoran)**: a web application for browsing a menu and placing orders, with order and menu management for the owner. I led the student team, set up the architecture and wrote most of the code. Built with TypeScript, Node.js and PostgreSQL.
 
-### Frameworks & Libraries
-![React](https://skillicons.dev/icons?i=react)
-![Next.js](https://skillicons.dev/icons?i=nextjs)
-![Express](https://skillicons.dev/icons?i=express)
-![Laravel](https://skillicons.dev/icons?i=laravel)
-![jQuery](https://skillicons.dev/icons?i=jquery)
-![Redux](https://skillicons.dev/icons?i=redux)
-![Jest](https://skillicons.dev/icons?i=jest)
+## Tools I use
 
-### Databases
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![PostgreSQL](https://skillicons.dev/icons?i=postgres)
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
+- **Frontend:** TypeScript, React, Next.js, Redux Toolkit, MUI
+- **Backend:** PHP, Laravel, MySQL, Redis
+- **Quality and delivery:** Pest, PHPStan, Docker, GitLab CI
+- **Data science:** Python, PyTorch, scikit-learn
 
-### Tools & Platforms
-![Git](https://skillicons.dev/icons?i=git)
-![Docker](https://skillicons.dev/icons?i=docker)
-![Postman](https://skillicons.dev/icons?i=postman)
-![Linux](https://skillicons.dev/icons?i=linux)
-
-## 🌐 Connect with Me
-
-[![Email](https://img.shields.io/badge/E--mail-marincovic4@gmail.com-red?logo=gmail&logoColor=white&style=for-the-badge)](mailto:marincovic4@gmail.com)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/marin-covic-6725b0263/)
-
-## 🏆 My Stats:
-
-<p>
-    <img height=175 alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=mcovic&show_icons=true&count_private=true&theme=dark" />&nbsp;&nbsp;
-    <img height=175 alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mcovic&layout=compact&theme=dark" />&nbsp;&nbsp;
-</p>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/marin-covic-6725b0263) | [marincovic.dev@gmail.com](mailto:marincovic.dev@gmail.com)
