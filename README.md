@@ -1,12 +1,18 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=500&color=768390&center=true&width=435&lines=Hi+there!+I'm+Marin.;Full-Stack+Web+Developer;Always+learning" width="435" alt="Typing animation: Hi there! I'm Marin. Full-Stack Web Developer. Always learning." />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=500&color=58A6FF&center=true&width=520&lines=Full-Stack+Developer;React,+Next.js,+TypeScript,+Laravel;Based+in+Split,+Croatia" width="520" alt="Typing animation: Full-Stack Developer. React, Next.js, TypeScript, Laravel. Based in Split, Croatia." />
   </a>
   <br /><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cts%2Claravel%2Cphp%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cpy&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,laravel,php,mysql,postgres,redis,docker,py&theme=light" width="435" alt="React, Next.js, TypeScript, Laravel, PHP, MySQL, PostgreSQL, Redis, Docker, Python" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=react" width="38" hspace="1" title="React" alt="React" />
+  <img src="https://skillicons.dev/icons?i=nextjs" width="38" hspace="1" title="Next.js" alt="Next.js" />
+  <img src="https://skillicons.dev/icons?i=ts" width="38" hspace="1" title="TypeScript" alt="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=laravel" width="38" hspace="1" title="Laravel" alt="Laravel" />
+  <img src="https://skillicons.dev/icons?i=php" width="38" hspace="1" title="PHP" alt="PHP" />
+  <img src="https://skillicons.dev/icons?i=mysql" width="38" hspace="1" title="MySQL" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=postgres" width="38" hspace="1" title="PostgreSQL" alt="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=redis" width="38" hspace="1" title="Redis" alt="Redis" />
+  <img src="https://skillicons.dev/icons?i=docker" width="38" hspace="1" title="Docker" alt="Docker" />
+  <img src="https://skillicons.dev/icons?i=py" width="38" hspace="1" title="Python" alt="Python" />
 </div>
 
 <br />
@@ -19,9 +25,11 @@ At work I build features from database design to the interface: access control, 
 
 I'm also completing a graduate degree in Data Science and Engineering at the University of Split, where I'm most interested in machine learning on text and speech.
 
-## Selected project
+## Selected projects
 
-**[Restaurant ordering application](https://github.com/mcovic/UPI_restoran)**: a web application for browsing a menu and placing orders, with order and menu management for the owner. I led the student team, set up the architecture and wrote most of the code. Built with TypeScript, Node.js and PostgreSQL.
+- **[Restaurant ordering application](https://github.com/mcovic/UPI_restoran)**: a web application for browsing a menu and placing orders, with order and menu management for the owner. I led the student team, set up the architecture and wrote most of the code. Built with TypeScript, Node.js and PostgreSQL.
+- **[Hair salon booking application](https://github.com/mcovic/OARWA_booking)**: booking for a hair salon with role-based access for the salon owner and customers. Built with React, TypeScript, Express and MongoDB.
+- **[Fantasy league application](https://github.com/mcovic/RiNBP_projekt)**: a fantasy league on MongoDB with aggregations and multi-document transactions. Built with Node.js, Express and EJS.
 
 ## Tools I use
 
@@ -30,4 +38,7 @@ I'm also completing a graduate degree in Data Science and Engineering at the Uni
 - **Quality and delivery:** Pest, PHPStan, Docker, GitLab CI
 - **Data science:** Python, PyTorch, scikit-learn
 
-[LinkedIn](https://www.linkedin.com/in/marin-covic-6725b0263) | [marincovic.dev@gmail.com](mailto:marincovic.dev@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/marin-covic-6725b0263"><img src="https://skillicons.dev/icons?i=linkedin" width="38" hspace="1" title="LinkedIn" alt="LinkedIn" /></a>
+  <a href="mailto:marincovic.dev@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="38" hspace="1" title="E-mail" alt="E-mail" /></a>
+</p>
