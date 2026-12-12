@@ -1,3 +1,16 @@
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=500&color=768390&center=true&width=435&lines=Hi+there!+I'm+Marin.;Full-Stack+Web+Developer;Always+learning" width="435" alt="Typing animation: Hi there! I'm Marin. Full-Stack Web Developer. Always learning." />
+  </a>
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cts%2Claravel%2Cphp%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cpy&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,laravel,php,mysql,postgres,redis,docker,py&theme=light" width="435" alt="React, Next.js, TypeScript, Laravel, PHP, MySQL, PostgreSQL, Redis, Docker, Python" />
+  </picture>
+</div>
+
+<br />
+
 # Hi, I'm Marin
 
 I'm a full-stack developer from Split, Croatia, working mainly with React, Next.js, TypeScript and Laravel.
