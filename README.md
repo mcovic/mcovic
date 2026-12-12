@@ -39,6 +39,7 @@ I'm also completing a graduate degree in Data Science and Engineering at the Uni
 - **Data science:** Python, PyTorch, scikit-learn
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marin-covic-6725b0263"><img src="https://skillicons.dev/icons?i=linkedin" width="38" hspace="1" title="LinkedIn" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/marin-%C4%8Dovi%C4%87-6725b0263
+"><img src="https://skillicons.dev/icons?i=linkedin" width="38" hspace="1" title="LinkedIn" alt="LinkedIn" /></a>
   <a href="mailto:marincovic.dev@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="38" hspace="1" title="E-mail" alt="E-mail" /></a>
 </p>
