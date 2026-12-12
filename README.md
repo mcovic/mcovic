@@ -21,7 +21,7 @@
 
 I'm a full-stack developer from Split, Croatia, working mainly with React, Next.js, TypeScript and Laravel.
 
-At work I build features from database design to the interface: access control, data exports, real-time updates and reporting. That code is private, so what you see here is mostly from my studies.
+At work I build features from database design to the interface: access control, data exports, real-time updates and reporting. That code is private, so what you see here is mostly from my studies or side projects.
 
 I'm also completing a graduate degree in Data Science and Engineering at the University of Split, where I'm most interested in machine learning on text and speech.
 
